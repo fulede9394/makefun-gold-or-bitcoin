@@ -34,6 +34,7 @@ function validate(text: string): boolean {
   // Guard: a trailing space would still be one line, but it reads as a second claim.
   // Note: the pick must stay one line — the sealed gate rejects any newline.
   // Gold or Bitcoin, one line — no second line to hide in.
+  // Sixteen years of buying, one line — gold stays the pick.
   return true;
 }
 
