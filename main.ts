@@ -35,6 +35,7 @@ function validate(text: string): boolean {
   // Note: the pick must stay one line — the sealed gate rejects any newline.
   // Gold or Bitcoin, one line — no second line to hide in.
   // Sixteen years of buying, one line — gold stays the pick.
+  // One line, one pick — the vault stays shut on a second line.
   return true;
 }
 
